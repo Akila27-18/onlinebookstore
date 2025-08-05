@@ -1,0 +1,27 @@
+[
+  {
+    "model": "bookstore.author",
+    "pk": 1,
+    "fields": {
+      "name": "J.R.R. Tolkien",
+      "bio": "English writer and professor."
+    }
+  },
+  {
+    "model": "bookstore.category",
+    "pk": 1,
+    "fields": {
+      "name": "Fantasy"
+    }
+  },
+  {
+    "model": "bookstore.book",
+    "pk": 1,
+    "fields": {
+      "title": "The Hobbit",
+      "price": "12.99",
+      "author": 1,
+      "categories": [1]
+    }
+  }
+]
