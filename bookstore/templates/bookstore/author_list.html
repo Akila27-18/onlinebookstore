@@ -1,0 +1,19 @@
+{% extends 'bookstore/base.html' %}
+{% block content %}
+<h2>Authors</h2>
+{% for author in authors %}
+<div class="card mb-3">
+    <div class="card-body">
+        <h4>{{ author.name }}</h4>
+        <p>{{ author.bio }}</p>
+        <p><strong>Books:</strong>
+            <ul>
+                {% for book in author.books.all %}
+                    <li>{{ book.title }} - ${{ book.price }}</li>
+                {% endfor %}
+            </ul>
+        </p>
+    </div>
+</div>
+{% endfor %}
+{% endblock %}

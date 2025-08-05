@@ -1,0 +1,1 @@
+gunicorn online_bookstore.wsgi:application
